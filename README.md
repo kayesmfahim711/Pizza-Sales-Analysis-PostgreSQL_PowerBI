@@ -8,7 +8,6 @@ The project combines SQL-based data analysis with interactive Power BI dashboard
 🛠️ Tools & Technologies
 
 PostgreSQL: Database management and SQL-based data analysis.
-
 Power BI: Direct PostgreSQL data connection and interactive dashboard development.
 
 Power Query: Data transformation and preparation.
