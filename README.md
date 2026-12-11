@@ -58,5 +58,5 @@ Performed SQL-based sales analysis using PostgreSQL to evaluate overall KPIs, re
 - Classic Deluxe ranked as the most ordered pizza.
 - Brie Carre was the lowest-performing pizza across revenue and order volume.
 
-**SQL Concepts Used:** SUM, COUNT, DISTINCT, ROUND, CAST, GROUP BY, ORDER BY, Subqueries, TO_CHAR, and LIMIT.
-**SQL Documentation:** [Pizza Sales SQL Queries.pdf](SQL/Pizza%20Sales%20SQL%20Queries.pdf)
+**SQL Concepts Used:** SUM, COUNT, DISTINCT, ROUND, CAST, GROUP BY, Window Function, Date & Time Function, ORDER BY, Subqueries, TO_CHAR, and LIMIT.
+**SQL Documentation:** [Pizza Sales SQL Queries.pdf](SQL_ANALYSIS/SQL_Quries.pdf)
