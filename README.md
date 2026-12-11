@@ -71,9 +71,10 @@ Performed SQL-based sales analysis using PostgreSQL to evaluate overall KPIs, re
 
 📁 Project Documentation
 
--Power BI Dashboard: [View Dashboard](Dashboard_Pages/Pizza_Sales_Dashboard.pdf)
--SQL Queries: [View Queries](SQL_ANALYSIS/SQL_Quries.pdf)
+- Power BI Dashboard: [View Dashboard](Dashboard_Pages/Pizza_Sales_Dashboard.pdf)
+- SQL Queries: [View Queries](SQL_ANALYSIS/SQL_Quries.pdf)
 
 ##Author
 Fahim
+
 [LinkedIN](https://www.linkedin.com/in/kayesmfahim/)
