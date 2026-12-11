@@ -1,6 +1,7 @@
 # Pizza_Sales_Analysis | PostgreSQL & PowerBI
 
 📌 Project Overview
+
 This project presents an end-to-end Pizza Sales Analysis solution using PostgreSQL and Power BI. The objective is to analyze sales performance, customer ordering patterns, product performance, and revenue trends to generate meaningful business insights.
 
 The project combines SQL-based data analysis with interactive Power BI dashboards. Data was connected directly from PostgreSQL to Power BI, creating an integrated workflow for data analysis, reporting, and visualization.
