@@ -75,6 +75,7 @@ Performed SQL-based sales analysis using PostgreSQL to evaluate overall KPIs, re
 - SQL Queries: [View Queries](SQL_ANALYSIS/SQL_Quries.pdf)
 
 ##Author
+
 Fahim
 
 [LinkedIN](https://www.linkedin.com/in/kayesmfahim/)
