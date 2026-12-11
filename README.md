@@ -11,20 +11,20 @@ The project combines SQL-based data analysis with interactive Power BI dashboard
 ### Page 1 – Executive Dashboard
 ![Sales Performance](Dashboard_Pages/01_Executive_Dashboard.png)
 
-### Page 2 – Order Performance
-![Order Performance](Dashboard_Pages/Pizza_Sales_Dashboard.pdf)
+### Page 2 – Order Performance Dashboard
+![Order Performance Analysis](Dashboard_Pages/02_Order_Performance_Dashboard.png)
 
-### Page 3 – Monthly Order Analysis
-![Monthly Order Analysis](Screenshots/3.Monthly_Order_Analysis.png)
+### Page 3 – Order Performance Dashboard With ToolTip
+![Order Performance Analysis](Dashboard_Pages/03_Order_Performance_Dashboard_ToolTips.png)
 
 ### Page 4 – MTD Revenue Analysis
-![MTD Revenue Analysis](Screenshots/4.MTD_Revenue_Analysis.png)
+![MTD Revenue Analysis](Dashboard_Pages/04_MTD_REPORT.png)
 
 ### Page 5 – MTD vs LMTD Analysis
-![MTD vs LMTD Analysis](Screenshots/5.MTD_vs_LMTD_Analysis.png)
+![MTD vs LMTD Analysis](Dashboard_Pages/05_MTD_VS_LMTD_REPORT.png)
 
 ### Page 6 – QTD Revenue Analysis
-![QTD Revenue Analysis](Screenshots/6.QTD_Revenue_Analysis.png)
+![QTD Revenue Analysis](Dashboard_Pages/06_QTD_REPORT.png)
 
 🛠️ Tools & Technologies:
 PostgreSQL: Database management and SQL-based data analysis.
