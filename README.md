@@ -60,3 +60,20 @@ Performed SQL-based sales analysis using PostgreSQL to evaluate overall KPIs, re
 
 **SQL Concepts Used:** SUM, COUNT, DISTINCT, ROUND, CAST, GROUP BY, Window Function, Date & Time Function, ORDER BY, Subqueries, TO_CHAR, and LIMIT.
 **SQL Documentation:** [Pizza Sales SQL Queries.pdf](SQL_ANALYSIS/SQL_Quries.pdf)
+
+🎯 Key Project Outcomes
+
+-Analyzed overall pizza sales performance using PostgreSQL.
+-Identified top-performing and low-performing pizza products.
+-Evaluated sales trends, peak ordering days, and hours.
+-Developed interactive Power BI dashboards for KPI monitoring and revenue analysis.
+-Applied Time Intelligence to compare MTD, LMTD, and QTD performance.
+
+📁 Project Documentation
+
+-Power BI Dashboard: [View Dashboard](Dashboard_Pages/Pizza_Sales_Dashboard.pdf)
+-SQL Queries: [View Queries](SQL_ANALYSIS/SQL_Quries.pdf)
+
+##Author
+Fahim
+[LinkedIN](https://www.linkedin.com/in/kayesmfahim/)
