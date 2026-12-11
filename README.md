@@ -12,7 +12,7 @@ The project combines SQL-based data analysis with interactive Power BI dashboard
 ![Sales Performance](Dashboard_Pages/01_Executive_Dashboard.png)
 
 ### Page 2 – Order Performance
-![Order Performance](Screenshots/2.Order_Performance.png)
+![Order Performance](Dashboard_Pages/Pizza_Sales_Dashboard.pdf)
 
 ### Page 3 – Monthly Order Analysis
 ![Monthly Order Analysis](Screenshots/3.Monthly_Order_Analysis.png)
