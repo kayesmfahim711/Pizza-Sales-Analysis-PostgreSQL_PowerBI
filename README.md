@@ -1,10 +1,25 @@
 # Pizza_Sales_Analysis | PostgreSQL & PowerBI
 
-📌 Project Overview:
+📌 Project Overview
 This project presents an end-to-end Pizza Sales Analysis solution using PostgreSQL and Power BI. The objective is to analyze sales performance, customer ordering patterns, product performance, and revenue trends to generate meaningful business insights.
 
 The project combines SQL-based data analysis with interactive Power BI dashboards. Data was connected directly from PostgreSQL to Power BI, creating an integrated workflow for data analysis, reporting, and visualization.
 
+🛠️ Tools & Technologies
+
+PostgreSQL: Database management and SQL-based data analysis.
+Power BI: Direct PostgreSQL data connection and interactive dashboard development.
+Power Query: Data transformation and preparation.
+DAX: KPI calculations and Time Intelligence.
+
+🔄 Data Workflow
+
+Connected to the PostgreSQL database.
+Explored and analyzed pizza sales data using SQL queries.
+Connected PostgreSQL directly to Power BI as the data source.
+Prepared and transformed data using Power Query.
+Developed calculated measures and KPIs using DAX.
+Created interactive dashboards to monitor sales, orders, and revenue performance.
 
 📊 Power BI Dashboard Preview
 
@@ -26,21 +41,6 @@ The project combines SQL-based data analysis with interactive Power BI dashboard
 ### Page 6 – QTD Revenue Analysis
 ![QTD Revenue Analysis](Dashboard_Pages/06_QTD_REPORT.png)
 
-🛠️ Tools & Technologies:
-PostgreSQL: Database management and SQL-based data analysis.
-Power BI: Direct PostgreSQL data connection and interactive dashboard development.
-Power Query: Data transformation and preparation.
-DAX: KPI calculations and Time Intelligence.
-
-🔄 Data Workflow:
-Connected to the PostgreSQL database.
-Explored and analyzed pizza sales data using SQL queries.
-Connected PostgreSQL directly to Power BI as the data source.
-Prepared and transformed data using Power Query.
-Developed calculated measures and KPIs using DAX.
-Created interactive dashboards to monitor sales, orders, and revenue performance.
-
---Analysis Part--
 🗄️ SQL Analysis | PostgreSQL
 
 Performed SQL-based sales analysis using PostgreSQL to evaluate overall KPIs, revenue trends, category contributions, and product performance.
